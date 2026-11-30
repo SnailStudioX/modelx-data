@@ -12,6 +12,7 @@
   "capabilities": {
     "tool_call": true,
     "reasoning": true,
+    "structured_output": true,
     "streaming": true
   },
   "modalities": {
@@ -25,7 +26,7 @@
   "endpoints": [
     "chat_completions"
   ],
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "_generated": {
     "name": "513a1418",
     "description": "8e6a63e5",
@@ -34,7 +35,7 @@
     "context_window": "4a1d32eb",
     "max_output_tokens": "f4376436",
     "model_type": "d669f408",
-    "capabilities": "3d69c795",
+    "capabilities": "2fe47005",
     "modalities": "68e53d93",
     "endpoints": "d8fa1080",
     "pricing": "4869976b"
