@@ -1,0 +1,26 @@
+{
+  "id": "stepfun/step-5",
+  "name": "step-5",
+  "created_by": "stepfun",
+  "source": "official",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "pricing": {
+    "input": 1,
+    "output": 2.7
+  },
+  "last_updated": "2026-12-01",
+  "_generated": {
+    "name": "50707d97",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "a19166f1",
+    "pricing": "41103e0d"
+  }
+}

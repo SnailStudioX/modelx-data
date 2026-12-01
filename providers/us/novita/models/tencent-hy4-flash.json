@@ -24,13 +24,13 @@
     ]
   },
   "pricing": {
-    "input": 0.035,
-    "output": 0.141
+    "input": 0.07,
+    "output": 0.281
   },
   "endpoints": [
     "chat_completions"
   ],
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "_generated": {
     "name": "aaa999f2",
     "description": "14097264",
@@ -41,7 +41,7 @@
     "model_type": "d669f408",
     "capabilities": "2fe47005",
     "modalities": "68e53d93",
-    "pricing": "396755ff",
+    "pricing": "cb2dd3ae",
     "endpoints": "d8fa1080"
   }
 }

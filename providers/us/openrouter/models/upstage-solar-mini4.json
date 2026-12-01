@@ -25,7 +25,7 @@
     "output": 0.2,
     "cached_input": 0.005
   },
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "_generated": {
     "name": "49d90bc8",
     "description": "02e42f1b",
@@ -34,6 +34,10 @@
     "max_output_tokens": "f7de594e",
     "capabilities": "f533f522",
     "modalities": "68e53d93",
-    "pricing": "6d6ec9c8"
-  }
+    "pricing": "6d6ec9c8",
+    "status": "2e2f74dc",
+    "deprecation_date": "a85c1c12"
+  },
+  "status": "deprecated",
+  "deprecation_date": "2026-12-03"
 }
