@@ -1,0 +1,38 @@
+{
+  "id": "stepfun-step-5",
+  "name": "Step-5",
+  "created_by": "stepfun",
+  "source": "official",
+  "family": "qiniu",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "output": 20
+  },
+  "last_updated": "2026-12-02",
+  "_generated": {
+    "name": "ecc5293c",
+    "family": "7b458690",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "0946b777",
+    "modalities": "3ad4060a",
+    "pricing": "90b0f52d"
+  }
+}

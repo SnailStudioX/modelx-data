@@ -17,18 +17,20 @@
   },
   "modalities": {
     "input": [
-      "text"
+      "text",
+      "image",
+      "video"
     ],
     "output": [
       "text"
     ]
   },
   "pricing": {
-    "input": 0.07,
-    "output": 1.32,
-    "cached_input": 0.07
+    "input": 1.2,
+    "output": 4,
+    "cached_input": 0.1
   },
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "_generated": {
     "name": "8e874f83",
     "family": "cb6bfc11",
@@ -39,7 +41,7 @@
     "context_window": "7d28a051",
     "max_output_tokens": "f7de594e",
     "capabilities": "f533f522",
-    "modalities": "68e53d93",
-    "pricing": "b4c4cfcb"
+    "modalities": "3ad4060a",
+    "pricing": "96fea572"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "id": "subquadratic/subq-savant-1.4",
+  "name": "subq-savant-1.4",
+  "created_by": "subquadratic",
+  "source": "official",
+  "context_window": 4200000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "pricing": {
+    "input": 0.1,
+    "output": 0.5
+  },
+  "last_updated": "2026-12-02",
+  "_generated": {
+    "name": "9e93e142",
+    "context_window": "b6ad0127",
+    "model_type": "d669f408",
+    "capabilities": "a19166f1",
+    "pricing": "dcd14f44"
+  }
+}
