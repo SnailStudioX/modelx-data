@@ -1,0 +1,39 @@
+{
+  "id": "medgemma2",
+  "name": "medgemma2",
+  "created_by": "google",
+  "source": "official",
+  "description": "Google&#39;s most advanced open model for health AI, built for real-world clinical workflows.",
+  "context_window": 131072,
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/medgemma2",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning_tokens": true,
+  "open_weight": true,
+  "last_updated": "2026-12-04",
+  "_generated": {
+    "name": "4a634b44",
+    "description": "ec22df01",
+    "context_window": "f7de594e",
+    "license": "6327aaea",
+    "page_url": "e94525b8",
+    "capabilities": "a19166f1",
+    "modalities": "6399757e",
+    "reasoning_tokens": "b326b506",
+    "open_weight": "b326b506"
+  }
+}
