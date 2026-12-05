@@ -1,0 +1,38 @@
+{
+  "id": "kandinsky/image-sr/v2",
+  "name": "Kandinsky Image SR 2.0",
+  "created_by": "kandinsky",
+  "source": "official",
+  "description": "Kandinsky ImageSR 2.0 enhances and upscales images, reconstructing fine details and textures while maintaining the overall structure and composition of the source image.",
+  "status": "active",
+  "release_date": "2026-12-03",
+  "model_type": "image",
+  "page_url": "https://fal.run/kandinsky/image-sr/v2",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "endpoints": [
+    "images"
+  ],
+  "last_updated": "2026-12-05",
+  "_generated": {
+    "name": "b3246c54",
+    "description": "138be906",
+    "status": "379ac110",
+    "release_date": "a85c1c12",
+    "model_type": "db8857fe",
+    "page_url": "2008137c",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc"
+  }
+}

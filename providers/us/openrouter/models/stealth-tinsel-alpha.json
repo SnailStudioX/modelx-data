@@ -1,0 +1,36 @@
+{
+  "id": "stealth/tinsel-alpha",
+  "name": "Tinsel Alpha",
+  "created_by": "stealth",
+  "source": "official",
+  "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks.",
+  "release_date": "2026-12-04",
+  "context_window": 1048576,
+  "max_output_tokens": 943718,
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "last_updated": "2026-12-05",
+  "_generated": {
+    "name": "f79072ef",
+    "description": "ad774297",
+    "release_date": "6312ca0f",
+    "context_window": "7d28a051",
+    "max_output_tokens": "7843f47e",
+    "capabilities": "f533f522",
+    "modalities": "c569b149"
+  }
+}
