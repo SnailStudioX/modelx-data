@@ -23,7 +23,7 @@
       "text"
     ]
   },
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "_generated": {
     "name": "f79072ef",
     "description": "ad774297",
@@ -31,6 +31,10 @@
     "context_window": "7d28a051",
     "max_output_tokens": "7843f47e",
     "capabilities": "f533f522",
-    "modalities": "c569b149"
-  }
+    "modalities": "c569b149",
+    "status": "2e2f74dc",
+    "deprecation_date": "64a9cde2"
+  },
+  "status": "deprecated",
+  "deprecation_date": "2026-12-08"
 }

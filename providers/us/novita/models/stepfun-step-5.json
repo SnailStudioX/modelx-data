@@ -1,0 +1,47 @@
+{
+  "id": "stepfun/step-5",
+  "name": "Step 5",
+  "created_by": "stepfun",
+  "source": "official",
+  "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.",
+  "status": "active",
+  "release_date": "2026-12-04",
+  "context_window": 1000000,
+  "max_output_tokens": 64000,
+  "model_type": "chat",
+  "capabilities": {
+    "tool_call": true,
+    "reasoning": true,
+    "structured_output": true,
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 1,
+    "output": 2.7
+  },
+  "endpoints": [
+    "chat_completions"
+  ],
+  "last_updated": "2026-12-08",
+  "_generated": {
+    "name": "4668f791",
+    "description": "ec2a7c33",
+    "status": "379ac110",
+    "release_date": "6312ca0f",
+    "context_window": "8155bc54",
+    "max_output_tokens": "762e98db",
+    "model_type": "d669f408",
+    "capabilities": "2fe47005",
+    "modalities": "68e53d93",
+    "pricing": "41103e0d",
+    "endpoints": "d8fa1080"
+  }
+}

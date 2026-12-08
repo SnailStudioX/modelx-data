@@ -1,6 +1,6 @@
 {
   "id": "cohere-parse-v5",
-  "name": "Cohere-parse-v5 Preview",
+  "name": "Cohere-parse-v5",
   "created_by": "cohere",
   "source": "official",
   "capabilities": {
@@ -17,9 +17,9 @@
       "text"
     ]
   },
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "_generated": {
-    "name": "a4b990bb",
+    "name": "09da629f",
     "capabilities": "1a260abc",
     "modalities": "6399757e"
   }

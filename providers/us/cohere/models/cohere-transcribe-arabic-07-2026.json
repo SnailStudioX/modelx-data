@@ -3,7 +3,7 @@
   "name": "cohere-transcribe-arabic-07-2026",
   "created_by": "cohere",
   "source": "official",
-  "description": "Finetune optimized for Arabic audio inputs",
+  "description": "Fine-tune of cohere-transcribe-03-2026 optimized for Arabic audio inputs.",
   "status": "active",
   "license": "proprietary",
   "page_url": "https://docs.cohere.com/docs/models#cohere-transcribe-arabic-07-2026",
@@ -16,10 +16,10 @@
       "text"
     ]
   },
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "_generated": {
     "name": "87be979f",
-    "description": "76f022d4",
+    "description": "95eee095",
     "status": "379ac110",
     "license": "9186c466",
     "page_url": "57fa6bfc",

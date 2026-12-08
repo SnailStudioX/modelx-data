@@ -1,6 +1,6 @@
 {
   "id": "cohere-rerank-v5-pro",
-  "name": "Cohere-rerank-v5-pro Preview",
+  "name": "Cohere-rerank-v5-pro",
   "created_by": "cohere",
   "source": "official",
   "capabilities": {
@@ -16,9 +16,9 @@
       "text"
     ]
   },
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "_generated": {
-    "name": "f5bde443",
+    "name": "398ad893",
     "capabilities": "6c301a15",
     "modalities": "68e53d93"
   }

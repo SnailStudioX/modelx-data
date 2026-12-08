@@ -25,9 +25,9 @@
     ]
   },
   "pricing": {
-    "input": 0.06,
-    "output": 0.18,
-    "cached_input": 0.012
+    "input": 0.12,
+    "output": 0.36,
+    "cached_input": 0.024
   },
   "endpoints": [
     "chat_completions"
@@ -37,7 +37,7 @@
   ],
   "reasoning_tokens": true,
   "open_weight": true,
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "_generated": {
     "name": "2b2758de",
     "description": "8401907d",
@@ -46,7 +46,7 @@
     "model_type": "d669f408",
     "capabilities": "d0cb1dc1",
     "modalities": "6399757e",
-    "pricing": "70d151c2",
+    "pricing": "64acd990",
     "endpoints": "d8fa1080",
     "tools": "f0c1dc7e",
     "reasoning_tokens": "b326b506",

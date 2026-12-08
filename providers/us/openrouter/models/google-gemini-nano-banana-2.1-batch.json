@@ -1,0 +1,41 @@
+{
+  "id": "google/gemini-nano-banana-2.1:batch",
+  "name": "Google: Nano Banana 2.1 (batch)",
+  "created_by": "google",
+  "source": "official",
+  "description": "Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editing model on the Flash tier, succeeding Nano Banana 2 and Nano Banana Pro.",
+  "release_date": "2026-10-06",
+  "context_window": 65536,
+  "max_output_tokens": 58982,
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "text"
+    ],
+    "output": [
+      "image",
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 0.75,
+    "output": 3.75,
+    "cached_input": 0.075
+  },
+  "last_updated": "2026-12-08",
+  "_generated": {
+    "name": "fe244a86",
+    "description": "46260739",
+    "release_date": "684e6a7f",
+    "context_window": "297ce0b3",
+    "max_output_tokens": "432a5944",
+    "capabilities": "f533f522",
+    "modalities": "f5e0517a",
+    "pricing": "ba418c83"
+  }
+}

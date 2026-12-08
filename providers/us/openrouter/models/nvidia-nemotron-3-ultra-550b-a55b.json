@@ -25,8 +25,8 @@
     ]
   },
   "pricing": {
-    "input": 0.5,
-    "output": 2.15,
+    "input": 0.25,
+    "output": 2,
     "cached_input": 0.1
   },
   "tools": [
@@ -44,8 +44,8 @@
     "tagline": "3975a265",
     "capabilities": "f533f522",
     "modalities": "68e53d93",
-    "pricing": "8e90a80d",
+    "pricing": "e51101d2",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-08"
 }
