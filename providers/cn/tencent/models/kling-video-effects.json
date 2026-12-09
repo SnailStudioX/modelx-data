@@ -1,0 +1,32 @@
+{
+  "id": "kling-video-effects",
+  "name": "kling-video-effects",
+  "created_by": "tencent",
+  "source": "official",
+  "family": "hunyuan",
+  "model_type": "image",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "pricing": {
+    "input": 10
+  },
+  "last_updated": "2026-12-09",
+  "_generated": {
+    "name": "edd76ca9",
+    "family": "39786cc8",
+    "model_type": "db8857fe",
+    "capabilities": "0fa77dc6",
+    "modalities": "bbf9b8bb",
+    "pricing": "cb8ff26c"
+  }
+}

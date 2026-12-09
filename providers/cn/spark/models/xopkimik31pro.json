@@ -1,0 +1,37 @@
+{
+  "id": "xopkimik31pro",
+  "name": "Kimi-K3.1-Pro",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "spark",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 13,
+    "output": 68,
+    "cached_input": 1.3
+  },
+  "last_updated": "2026-12-09",
+  "_generated": {
+    "name": "40d117bb",
+    "family": "92678943",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "1d6c1abb",
+    "modalities": "68e53d93",
+    "pricing": "28b4ac4e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "magi-video-v2",
+  "name": "magi-video-v2",
+  "created_by": "tencent",
+  "source": "official",
+  "family": "hunyuan",
+  "model_type": "image",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "pricing": {
+    "input": 1080
+  },
+  "last_updated": "2026-12-09",
+  "_generated": {
+    "name": "3e7966bf",
+    "family": "39786cc8",
+    "model_type": "db8857fe",
+    "capabilities": "0fa77dc6",
+    "modalities": "bbf9b8bb",
+    "pricing": "19fcd7e1"
+  }
+}

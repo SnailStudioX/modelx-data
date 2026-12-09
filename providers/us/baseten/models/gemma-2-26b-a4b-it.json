@@ -1,0 +1,31 @@
+{
+  "id": "gemma-2-26b-a4b-it",
+  "name": "gemma-2-26b-a4b-it",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemma-2",
+  "parameters": 26,
+  "active_parameters": 4,
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "open_weight": true,
+  "last_updated": "2026-12-09",
+  "_generated": {
+    "name": "624c3f33",
+    "family": "e8114e3e",
+    "parameters": "4e732ced",
+    "active_parameters": "a87ff679",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "open_weight": "b326b506"
+  }
+}
