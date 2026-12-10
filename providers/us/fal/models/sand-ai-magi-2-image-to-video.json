@@ -1,0 +1,39 @@
+{
+  "id": "sand-ai/magi-2/image-to-video",
+  "name": "Magi 2 Image to Video",
+  "created_by": "sand-ai",
+  "source": "official",
+  "description": "Animates a starting image into 1080p video with an optional ending frame, motion prompt, and synchronized audio.",
+  "status": "active",
+  "release_date": "2026-11-30",
+  "model_type": "video",
+  "page_url": "https://fal.run/sand-ai/magi-2/image-to-video",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "endpoints": [
+    "video"
+  ],
+  "last_updated": "2026-12-10",
+  "_generated": {
+    "name": "93a9f3da",
+    "description": "c5dbb2e1",
+    "status": "379ac110",
+    "release_date": "2573f3da",
+    "model_type": "4d1b75ca",
+    "page_url": "ddf865a4",
+    "capabilities": "d3117eb0",
+    "modalities": "8ff0f40b",
+    "endpoints": "7a78c070"
+  }
+}

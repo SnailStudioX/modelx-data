@@ -3,7 +3,7 @@
   "name": "Seedance 2.5 Image to Video",
   "created_by": "bytedance",
   "source": "official",
-  "description": "Dreamina Seedance 2.5 animates a single still into a native 30-second clip at up to 720p, extending one frame into continuous, coherent motion without the drift or stitching of shorter multi-clip work",
+  "description": "Dreamina Seedance 2.5 animates a single still into a native 30-second clip at up to 4K, extending one frame into continuous, coherent motion without the drift or stitching of shorter multi-clip workfl",
   "status": "active",
   "release_date": "2026-07-20",
   "model_type": "video",
@@ -23,10 +23,10 @@
   "endpoints": [
     "video"
   ],
-  "last_updated": "2026-10-17",
+  "last_updated": "2026-12-10",
   "_generated": {
     "name": "58a2f9dc",
-    "description": "ea8abaac",
+    "description": "45899d25",
     "status": "379ac110",
     "release_date": "7047ff2b",
     "model_type": "4d1b75ca",

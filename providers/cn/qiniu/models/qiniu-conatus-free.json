@@ -14,8 +14,7 @@
   },
   "modalities": {
     "input": [
-      "text",
-      "image"
+      "text"
     ],
     "output": [
       "text"
@@ -24,14 +23,14 @@
   "pricing": {
     "output": 0
   },
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "_generated": {
     "name": "22c5e1ad",
     "family": "7b458690",
     "context_window": "8155bc54",
     "model_type": "d669f408",
     "capabilities": "0946b777",
-    "modalities": "6399757e",
+    "modalities": "68e53d93",
     "pricing": "49e8f102"
   }
 }
