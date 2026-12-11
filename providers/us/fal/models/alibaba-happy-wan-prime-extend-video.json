@@ -1,6 +1,6 @@
 {
   "id": "alibaba/happy-wan/prime/extend-video",
-  "name": "HappyWan Prime",
+  "name": "HappyWan Prime Extend Video",
   "created_by": "alibaba",
   "source": "official",
   "description": "HappyWan Prime continues an existing video from a text prompt and optional image, video, and audio references.",
@@ -11,9 +11,9 @@
   "capabilities": {
     "vision": true
   },
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "_generated": {
-    "name": "816be546",
+    "name": "d1e910f4",
     "description": "45f90509",
     "status": "379ac110",
     "release_date": "c043bc0c",

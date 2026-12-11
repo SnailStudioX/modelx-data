@@ -1,6 +1,6 @@
 {
   "id": "alibaba/happy-wan/extend-video",
-  "name": "Happy Wan",
+  "name": "HappyWan Extend Video",
   "created_by": "alibaba",
   "source": "official",
   "description": "Happy Wan continues an existing video from a text prompt and optional image, video, and audio references, returning only the newly generated segment.",
@@ -11,9 +11,9 @@
   "capabilities": {
     "vision": true
   },
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "_generated": {
-    "name": "1aa57ead",
+    "name": "429cc7b3",
     "description": "9108e4d5",
     "status": "379ac110",
     "release_date": "2e777828",

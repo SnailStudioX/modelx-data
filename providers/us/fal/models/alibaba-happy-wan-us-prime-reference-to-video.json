@@ -1,6 +1,6 @@
 {
   "id": "alibaba/happy-wan/us/prime/reference-to-video",
-  "name": "HappyWan Prime US",
+  "name": "HappyWan Prime US Reference to Video",
   "created_by": "alibaba",
   "source": "official",
   "description": "HappyWan Prime US generates video from reference images, videos, and audio guided by a text prompt, with optional output audio and configurable duration and resolution.",
@@ -24,9 +24,9 @@
   "endpoints": [
     "video"
   ],
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "_generated": {
-    "name": "bc01f44c",
+    "name": "eea4b23c",
     "description": "84c0e1a7",
     "status": "379ac110",
     "release_date": "64a9cde2",
