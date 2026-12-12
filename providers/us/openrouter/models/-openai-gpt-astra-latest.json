@@ -15,7 +15,8 @@
   "modalities": {
     "input": [
       "image",
-      "text"
+      "text",
+      "audio"
     ],
     "output": [
       "text"
@@ -26,7 +27,7 @@
     "output": 40,
     "cached_input": 0.4
   },
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "_generated": {
     "name": "7d456b38",
     "description": "0fa9b2cf",
@@ -34,7 +35,7 @@
     "context_window": "f170ebb2",
     "max_output_tokens": "34434798",
     "capabilities": "f533f522",
-    "modalities": "8b8b28d1",
+    "modalities": "b1cc57a5",
     "pricing": "8fb45ad9"
   }
 }

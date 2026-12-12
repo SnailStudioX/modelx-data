@@ -6,7 +6,7 @@
   "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
   "release_date": "2026-08-11",
   "context_window": 1048576,
-  "max_output_tokens": 235929,
+  "max_output_tokens": 943718,
   "capabilities": {
     "tool_call": true,
     "structured_output": true,
@@ -21,19 +21,19 @@
     ]
   },
   "pricing": {
-    "input": 0.025,
-    "output": 0.1,
-    "cached_input": 0.005
+    "input": 0.05,
+    "output": 0.16,
+    "cached_input": 0.01
   },
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "_generated": {
     "name": "658a020c",
     "description": "bac759fa",
     "release_date": "c2572fd1",
     "context_window": "7d28a051",
-    "max_output_tokens": "7ad80673",
+    "max_output_tokens": "7843f47e",
     "capabilities": "f533f522",
     "modalities": "68e53d93",
-    "pricing": "77091c92"
+    "pricing": "062ea0c4"
   }
 }
