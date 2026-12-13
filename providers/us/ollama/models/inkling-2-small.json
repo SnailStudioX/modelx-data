@@ -9,15 +9,11 @@
   "parameters": 594,
   "page_url": "https://ollama.com/library/inkling-2-small",
   "capabilities": {
-    "streaming": true,
-    "vision": true,
-    "tool_call": true,
-    "reasoning": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "text",
-      "image"
+      "text"
     ],
     "output": [
       "text"
@@ -25,7 +21,7 @@
   },
   "reasoning_tokens": true,
   "open_weight": true,
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "_generated": {
     "name": "24255150",
     "description": "c38bfd7c",
@@ -33,8 +29,8 @@
     "license": "6327aaea",
     "parameters": "076a0c97",
     "page_url": "05c6920a",
-    "capabilities": "a19166f1",
-    "modalities": "6399757e",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "reasoning_tokens": "b326b506",
     "open_weight": "b326b506"
   }

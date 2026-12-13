@@ -1,0 +1,21 @@
+{
+  "id": "assemblyai/tts-1.1",
+  "name": "tts-1.1",
+  "created_by": "assemblyai",
+  "source": "official",
+  "family": "tts",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 15,
+    "output": 0
+  },
+  "last_updated": "2026-12-13",
+  "_generated": {
+    "name": "227b09cb",
+    "family": "4e16a2cf",
+    "capabilities": "0fa77dc6",
+    "pricing": "279488b2"
+  }
+}

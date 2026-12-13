@@ -1,0 +1,19 @@
+{
+  "id": "inworld/inworld-tts-2-flash",
+  "name": "inworld-tts-2-flash",
+  "created_by": "inworld",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 15,
+    "output": 0
+  },
+  "last_updated": "2026-12-13",
+  "_generated": {
+    "name": "024fd3bd",
+    "capabilities": "0fa77dc6",
+    "pricing": "279488b2"
+  }
+}
