@@ -10,6 +10,7 @@
   "max_output_tokens": 32768,
   "capabilities": {
     "tool_call": true,
+    "structured_output": true,
     "reasoning": true
   },
   "modalities": {
@@ -28,7 +29,7 @@
     "output": 1,
     "cached_input": 0.05
   },
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "_generated": {
     "name": "6494cd7b",
     "family": "1a23786e",
@@ -36,7 +37,7 @@
     "release_date": "a26e6340",
     "context_window": "7d28a051",
     "max_output_tokens": "f4376436",
-    "capabilities": "05723a3e",
+    "capabilities": "f533f522",
     "modalities": "c569b149",
     "pricing": "a279a5b9"
   }

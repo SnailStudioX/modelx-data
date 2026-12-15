@@ -1,0 +1,21 @@
+{
+  "id": "quiverai/arrow-2.5",
+  "name": "arrow-2.5",
+  "created_by": "quiverai",
+  "source": "official",
+  "context_window": 131100,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "last_updated": "2026-12-15",
+  "_generated": {
+    "name": "48d6ae16",
+    "context_window": "a683b9ae",
+    "model_type": "d669f408",
+    "capabilities": "a19166f1"
+  }
+}

@@ -3,7 +3,7 @@
   "name": "Kling Video V3 Standard Turbo Image to Video",
   "created_by": "fal",
   "source": "official",
-  "description": "Kling 3.0 Turbo Standard animates a first and last frame reference image into 720P video with native audio, delivering quick, affordable image-driven motion for fast turnaround",
+  "description": "Kling 3.0 Turbo Standard animates a first-frame reference image into 720P video with native audio, delivering quick, affordable image-driven motion for fast turnaround",
   "status": "active",
   "release_date": "2026-06-16",
   "model_type": "video",
@@ -28,7 +28,7 @@
   "last_seen_at": "2026-06-24",
   "_generated": {
     "name": "9685a491",
-    "description": "5794ae98",
+    "description": "52092977",
     "status": "379ac110",
     "release_date": "3eed1aa6",
     "model_type": "4d1b75ca",
@@ -39,5 +39,5 @@
     "endpoints": "7a78c070",
     "last_seen_at": "b7ac61f6"
   },
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-15"
 }

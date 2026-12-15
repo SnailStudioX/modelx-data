@@ -14,15 +14,15 @@
   },
   "pricing": {
     "input": 0.45,
-    "output": 12
+    "output": 9
   },
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "_generated": {
     "name": "73e8093c",
     "family": "73e8093c",
     "context_window": "8155bc54",
     "model_type": "d669f408",
     "capabilities": "a19166f1",
-    "pricing": "53bfefc4"
+    "pricing": "f29b50f2"
   }
 }

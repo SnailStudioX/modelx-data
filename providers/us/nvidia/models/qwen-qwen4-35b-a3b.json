@@ -1,0 +1,20 @@
+{
+  "id": "qwen/qwen4-35b-a3b",
+  "name": "qwen4-35b-a3b",
+  "created_by": "qwen",
+  "source": "official",
+  "family": "qwen4",
+  "parameters": 35,
+  "active_parameters": 3,
+  "capabilities": {
+    "streaming": true
+  },
+  "last_updated": "2026-12-15",
+  "_generated": {
+    "name": "b92403cc",
+    "family": "ba67260b",
+    "parameters": "1c383cd3",
+    "active_parameters": "eccbc87e",
+    "capabilities": "0fa77dc6"
+  }
+}
