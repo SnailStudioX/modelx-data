@@ -1,0 +1,22 @@
+{
+  "id": "google/gemini-decision-2",
+  "name": "gemini-decision-2",
+  "created_by": "google",
+  "source": "official",
+  "context_window": 262100,
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "pricing": {
+    "input": 0.1,
+    "output": 0
+  },
+  "last_updated": "2026-12-16",
+  "_generated": {
+    "name": "949c0dcf",
+    "context_window": "b23f4471",
+    "capabilities": "8a3b232e",
+    "pricing": "fceb22e8"
+  }
+}
