@@ -1,0 +1,21 @@
+{
+  "id": "google/gemini-live-1",
+  "name": "gemini-live-1",
+  "created_by": "google",
+  "source": "official",
+  "family": "gemini-1",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.75,
+    "output": 4.5
+  },
+  "last_updated": "2026-12-17",
+  "_generated": {
+    "name": "d4fd3e9e",
+    "family": "fc829fe9",
+    "capabilities": "0fa77dc6",
+    "pricing": "0b3f9064"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "sensenova-sensenova-6.9-flash",
+  "name": "SenseNova-6.9-Flash",
+  "created_by": "sensetime",
+  "source": "official",
+  "family": "qiniu",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "output": 4
+  },
+  "last_updated": "2026-12-17",
+  "_generated": {
+    "name": "69a929e4",
+    "family": "7b458690",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "0946b777",
+    "modalities": "6399757e",
+    "pricing": "27ef3bb4"
+  }
+}

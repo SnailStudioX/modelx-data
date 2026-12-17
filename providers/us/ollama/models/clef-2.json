@@ -1,0 +1,35 @@
+{
+  "id": "clef-2",
+  "name": "clef-2",
+  "created_by": "unknown",
+  "source": "official",
+  "description": "Cloudflare&#39;s multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+  "context_window": 65536,
+  "license": "apache-2.0",
+  "page_url": "https://ollama.com/library/clef-2",
+  "capabilities": {
+    "streaming": true,
+    "vision": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "open_weight": true,
+  "last_updated": "2026-12-17",
+  "_generated": {
+    "name": "2b6ed6aa",
+    "description": "aa631f94",
+    "context_window": "297ce0b3",
+    "license": "60245731",
+    "page_url": "cf651d73",
+    "capabilities": "8a3b232e",
+    "modalities": "6399757e",
+    "open_weight": "b326b506"
+  }
+}

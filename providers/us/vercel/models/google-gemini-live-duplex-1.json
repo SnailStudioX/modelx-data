@@ -1,0 +1,19 @@
+{
+  "id": "google/gemini-live-duplex-1",
+  "name": "gemini-live-duplex-1",
+  "created_by": "google",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 1.5,
+    "output": 7.5
+  },
+  "last_updated": "2026-12-17",
+  "_generated": {
+    "name": "ac6c31bd",
+    "capabilities": "0fa77dc6",
+    "pricing": "c99e0f75"
+  }
+}
