@@ -22,11 +22,11 @@
     ]
   },
   "pricing": {
-    "input": 0.024,
-    "output": 0.097,
-    "cached_input": 0.011
+    "input": 0.06,
+    "output": 0.24,
+    "cached_input": 0.028
   },
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "_generated": {
     "name": "bd3f564d",
     "description": "bf6f65af",
@@ -35,6 +35,6 @@
     "max_output_tokens": "297ce0b3",
     "capabilities": "f533f522",
     "modalities": "6399757e",
-    "pricing": "74cc593a"
+    "pricing": "bcb84e07"
   }
 }

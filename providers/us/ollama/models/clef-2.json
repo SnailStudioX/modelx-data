@@ -21,7 +21,7 @@
     ]
   },
   "open_weight": true,
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "_generated": {
     "name": "2b6ed6aa",
     "description": "aa631f94",
@@ -30,6 +30,10 @@
     "page_url": "cf651d73",
     "capabilities": "8a3b232e",
     "modalities": "6399757e",
-    "open_weight": "b326b506"
-  }
+    "open_weight": "b326b506",
+    "release_date": "d0164be5",
+    "parameters": "1c383cd3"
+  },
+  "release_date": "2026-12-11",
+  "parameters": 35
 }

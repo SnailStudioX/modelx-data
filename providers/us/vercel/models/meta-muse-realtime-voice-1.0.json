@@ -1,0 +1,19 @@
+{
+  "id": "meta/muse-realtime-voice-1.0",
+  "name": "muse-realtime-voice-1.0",
+  "created_by": "meta",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0,
+    "output": 0
+  },
+  "last_updated": "2026-12-18",
+  "_generated": {
+    "name": "9a5cd768",
+    "capabilities": "0fa77dc6",
+    "pricing": "9a7a9781"
+  }
+}
