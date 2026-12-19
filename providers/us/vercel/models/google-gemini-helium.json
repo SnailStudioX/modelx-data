@@ -1,0 +1,26 @@
+{
+  "id": "google/gemini-helium",
+  "name": "gemini-helium",
+  "created_by": "google",
+  "source": "official",
+  "context_window": 1000000,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "pricing": {
+    "input": 1.5,
+    "output": 7.5
+  },
+  "last_updated": "2026-12-19",
+  "_generated": {
+    "name": "cbc82d7d",
+    "context_window": "8155bc54",
+    "model_type": "d669f408",
+    "capabilities": "a19166f1",
+    "pricing": "c99e0f75"
+  }
+}

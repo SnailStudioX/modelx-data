@@ -8,12 +8,10 @@
   "model_type": "chat",
   "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-54",
   "capabilities": {
-    "streaming": true,
-    "vision": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "image",
       "text"
     ],
     "output": [
@@ -26,10 +24,10 @@
     "context_window": "f170ebb2",
     "model_type": "d669f408",
     "page_url": "028a5efc",
-    "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "max_output_tokens": "34434798"
   },
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "max_output_tokens": 128000
 }

@@ -28,9 +28,9 @@
     ]
   },
   "pricing": {
-    "input": 0.033,
-    "output": 0.121,
-    "cached_input": 0.009
+    "input": 0.056,
+    "output": 0.169,
+    "cached_input": 0.028
   },
   "tools": [
     "function_calling"
@@ -48,8 +48,8 @@
     "tagline": "b4d695e8",
     "capabilities": "f533f522",
     "modalities": "1e916c3b",
-    "pricing": "9d90172f",
+    "pricing": "7b6a8a4d",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-19"
 }

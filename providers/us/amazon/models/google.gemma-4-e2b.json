@@ -8,15 +8,11 @@
   "model_type": "chat",
   "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-google-gemma-4-e2b",
   "capabilities": {
-    "streaming": true,
-    "vision": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "audio",
-      "image",
-      "text",
-      "video"
+      "text"
     ],
     "output": [
       "text"
@@ -28,8 +24,8 @@
     "context_window": "34434798",
     "model_type": "d669f408",
     "page_url": "c18f0772",
-    "capabilities": "8a3b232e",
-    "modalities": "b7a3ac68"
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
   },
-  "last_updated": "2026-12-18"
+  "last_updated": "2026-12-19"
 }

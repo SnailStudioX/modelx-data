@@ -1,0 +1,20 @@
+{
+  "id": "topaz/bit-depth/video",
+  "name": "Topaz Bit Depth Video",
+  "created_by": "topaz",
+  "source": "official",
+  "description": "Convert 8-bit SDR video to 10-bit with Topaz Labs Hyperion 3 Bit-Depth, removing banding in gradients while keeping the source resolution and SDR (BT.709) color.",
+  "status": "active",
+  "release_date": "2026-12-16",
+  "model_type": "other",
+  "page_url": "https://fal.run/topaz/bit-depth/video",
+  "last_updated": "2026-12-19",
+  "_generated": {
+    "name": "7c379165",
+    "description": "cae3dec6",
+    "status": "379ac110",
+    "release_date": "bd509c56",
+    "model_type": "ddb0b7bc",
+    "page_url": "52e517e3"
+  }
+}

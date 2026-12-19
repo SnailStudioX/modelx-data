@@ -10,12 +10,10 @@
   "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-1",
   "capabilities": {
     "streaming": true,
-    "vision": true,
     "reasoning": true
   },
   "modalities": {
     "input": [
-      "image",
       "text"
     ],
     "output": [
@@ -23,7 +21,7 @@
     ]
   },
   "reasoning_tokens": true,
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "_generated": {
     "name": "8c0d4a03",
     "release_date": "8045414c",
@@ -31,8 +29,8 @@
     "max_output_tokens": "34434798",
     "model_type": "d669f408",
     "page_url": "c3128bea",
-    "capabilities": "8d009641",
-    "modalities": "8b8b28d1",
+    "capabilities": "b011c6b4",
+    "modalities": "68e53d93",
     "reasoning_tokens": "b326b506"
   }
 }

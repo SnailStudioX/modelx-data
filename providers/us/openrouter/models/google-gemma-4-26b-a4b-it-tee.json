@@ -7,7 +7,7 @@
   "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind.",
   "release_date": "2026-04-03",
   "context_window": 262144,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 235929,
   "parameters": 26,
   "active_parameters": 4,
   "capabilities": {
@@ -26,22 +26,22 @@
     ]
   },
   "pricing": {
-    "input": 0.04,
-    "output": 0.146,
-    "cached_input": 0.011
+    "input": 0.032,
+    "output": 0.117,
+    "cached_input": 0.009
   },
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "_generated": {
     "name": "2a3e351f",
     "family": "811b6704",
     "description": "b4d695e8",
     "release_date": "18e99417",
     "context_window": "4a1d32eb",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "7ad80673",
     "parameters": "4e732ced",
     "active_parameters": "a87ff679",
     "capabilities": "f533f522",
     "modalities": "1e916c3b",
-    "pricing": "693b17dc"
+    "pricing": "279171f4"
   }
 }

@@ -3,15 +3,13 @@
   "name": "Mistral Large 3",
   "created_by": "mistral",
   "source": "official",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "model_type": "chat",
   "capabilities": {
-    "streaming": true,
-    "vision": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "image",
       "text"
     ],
     "output": [
@@ -21,8 +19,8 @@
   "_generated": {
     "name": "350f6743",
     "model_type": "d669f408",
-    "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "parameters": "8fecb208",
     "release_date": "75f289bd",
     "context_window": "2fd324cb",

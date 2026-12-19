@@ -13,15 +13,13 @@
   },
   "modalities": {
     "input": [
-      "audio",
       "text"
     ],
     "output": [
-      "audio",
       "text"
     ]
   },
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "_generated": {
     "name": "c46ae335",
     "release_date": "5678bd8d",
@@ -30,6 +28,6 @@
     "model_type": "d669f408",
     "page_url": "db70af7a",
     "capabilities": "0fa77dc6",
-    "modalities": "aeba3801"
+    "modalities": "68e53d93"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "id": "google/gemini-helium:batch",
+  "name": "Google: Gemini Helium (batch)",
+  "created_by": "google",
+  "source": "official",
+  "description": "Gemini Helium is Google’s successor to Gemini Hydrogen.",
+  "release_date": "2026-12-18",
+  "context_window": 1048576,
+  "max_output_tokens": 65536,
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "image",
+      "text",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 0.75,
+    "output": 3.75,
+    "cached_input": 0.038
+  },
+  "last_updated": "2026-12-19",
+  "_generated": {
+    "name": "55392417",
+    "description": "59a2a0ac",
+    "release_date": "e12fd0e5",
+    "context_window": "7d28a051",
+    "max_output_tokens": "297ce0b3",
+    "capabilities": "f533f522",
+    "modalities": "b7a3ac68",
+    "pricing": "dc9845c7"
+  }
+}

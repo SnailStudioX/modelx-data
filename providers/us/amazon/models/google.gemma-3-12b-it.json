@@ -3,15 +3,13 @@
   "name": "Gemma 3 12B IT",
   "created_by": "google",
   "source": "official",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "model_type": "chat",
   "capabilities": {
-    "streaming": true,
-    "vision": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "image",
       "text"
     ],
     "output": [
@@ -21,8 +19,8 @@
   "_generated": {
     "name": "f56daafc",
     "model_type": "d669f408",
-    "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "parameters": "c20ad4d7",
     "release_date": "826a3ce0",
     "context_window": "34434798",

@@ -3,17 +3,14 @@
   "name": "Marengo Embed v2.7",
   "created_by": "twelvelabs",
   "source": "official",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "model_type": "embed",
   "capabilities": {
     "vision": true
   },
   "modalities": {
     "input": [
-      "image",
-      "audio",
-      "text",
-      "video"
+      "text"
     ],
     "output": [
       "text"
@@ -23,7 +20,7 @@
     "name": "73a02826",
     "model_type": "764cb3de",
     "capabilities": "d3117eb0",
-    "modalities": "40464817",
+    "modalities": "68e53d93",
     "release_date": "b1fa8211",
     "page_url": "89c3061d"
   },

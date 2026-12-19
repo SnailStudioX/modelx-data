@@ -3,16 +3,14 @@
   "name": "Qwen3 VL 235B A22B",
   "created_by": "qwen",
   "source": "official",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "family": "qwen.",
   "model_type": "chat",
   "capabilities": {
-    "streaming": true,
-    "vision": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "image",
       "text"
     ],
     "output": [
@@ -23,8 +21,8 @@
     "name": "ac2ffeb3",
     "family": "4f268b83",
     "model_type": "d669f408",
-    "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "parameters": "577ef115",
     "active_parameters": "b6d767d2",
     "release_date": "142ddad6",

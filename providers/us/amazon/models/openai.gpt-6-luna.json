@@ -8,27 +8,25 @@
   "model_type": "chat",
   "page_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-luna",
   "capabilities": {
-    "streaming": true,
-    "vision": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "image",
       "text"
     ],
     "output": [
       "text"
     ]
   },
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "_generated": {
     "name": "2c3ccb15",
     "release_date": "a771be49",
     "context_window": "f170ebb2",
     "model_type": "d669f408",
     "page_url": "c47ad98f",
-    "capabilities": "8a3b232e",
-    "modalities": "8b8b28d1",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "max_output_tokens": "34434798"
   },
   "max_output_tokens": 128000
