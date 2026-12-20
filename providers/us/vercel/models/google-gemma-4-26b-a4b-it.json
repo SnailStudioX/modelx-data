@@ -11,8 +11,7 @@
   "capabilities": {
     "streaming": true,
     "vision": true,
-    "tool_call": true,
-    "reasoning": true
+    "tool_call": true
   },
   "pricing": {
     "input": 0.13,
@@ -36,10 +35,10 @@
     "model_type": "d669f408",
     "parameters": "4e732ced",
     "active_parameters": "a87ff679",
-    "capabilities": "a19166f1",
+    "capabilities": "fc36814c",
     "pricing": "38055df7",
     "modalities": "68e53d93",
     "tools": "f0c1dc7e"
   },
-  "last_updated": "2026-12-19"
+  "last_updated": "2026-12-20"
 }
