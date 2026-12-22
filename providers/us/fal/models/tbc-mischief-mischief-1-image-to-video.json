@@ -1,0 +1,38 @@
+{
+  "id": "tbc/mischief/mischief-1/image-to-video",
+  "name": "Mischief 1 Image to Video",
+  "created_by": "tbc",
+  "source": "official",
+  "description": "TBC mischief 1 is the world's first neuron-derived video model.",
+  "status": "active",
+  "release_date": "2026-12-20",
+  "model_type": "video",
+  "page_url": "https://fal.run/tbc/mischief/mischief-1/image-to-video",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "endpoints": [
+    "video"
+  ],
+  "last_updated": "2026-12-22",
+  "_generated": {
+    "name": "31e24e49",
+    "description": "c17c9fad",
+    "status": "379ac110",
+    "release_date": "248e4bc1",
+    "model_type": "4d1b75ca",
+    "page_url": "6ca631e5",
+    "capabilities": "d3117eb0",
+    "modalities": "85fd0565",
+    "endpoints": "7a78c070"
+  }
+}

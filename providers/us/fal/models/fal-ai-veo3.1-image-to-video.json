@@ -1,6 +1,6 @@
 {
   "id": "fal-ai/veo3.1/image-to-video",
-  "name": "Veo 3.1",
+  "name": "Veo 3.1 Image to Video",
   "created_by": "fal",
   "source": "official",
   "description": "Veo 3.1 is the latest state-of-the art video generation model from Google DeepMind",
@@ -26,7 +26,7 @@
   ],
   "last_seen_at": "2026-04-28",
   "_generated": {
-    "name": "7db5be58",
+    "name": "e9e0d4fa",
     "description": "b094b1eb",
     "status": "379ac110",
     "release_date": "0630b02b",
@@ -38,5 +38,5 @@
     "endpoints": "7a78c070",
     "last_seen_at": "52326430"
   },
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }

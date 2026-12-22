@@ -1,0 +1,38 @@
+{
+  "id": "openai/gpt-6.2-cyber",
+  "name": "OpenAI: GPT-6.2 Cyber",
+  "created_by": "openai",
+  "source": "official",
+  "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research.",
+  "release_date": "2026-12-21",
+  "context_window": 1050000,
+  "max_output_tokens": 128000,
+  "capabilities": {
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 40,
+    "output": 200,
+    "cached_input": 2
+  },
+  "last_updated": "2026-12-22",
+  "_generated": {
+    "name": "796ee67c",
+    "description": "4e1de657",
+    "release_date": "97d05589",
+    "context_window": "f170ebb2",
+    "max_output_tokens": "34434798",
+    "capabilities": "ee598c3a",
+    "modalities": "68e53d93",
+    "pricing": "24051b86"
+  }
+}

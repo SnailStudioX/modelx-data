@@ -1,0 +1,27 @@
+{
+  "id": "sensenova-sensenova-u1.6-8b-mot",
+  "name": "sensenova/SenseNova-U1.6-8B-MoT",
+  "created_by": "siliconflow",
+  "source": "official",
+  "family": "siliconflow",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "last_updated": "2026-12-22",
+  "_generated": {
+    "name": "1bb0f5af",
+    "family": "204baa33",
+    "model_type": "d669f408",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93"
+  }
+}

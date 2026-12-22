@@ -1,0 +1,34 @@
+{
+  "id": "bytedance/seedance-2.6/flash/text-to-video",
+  "name": "Seedance 2.6 Flash Text to Video",
+  "created_by": "bytedance",
+  "source": "official",
+  "description": "Dreamina Seedance 2.6 Flash is the fast tier of Seedance 2.6.",
+  "status": "active",
+  "release_date": "2026-12-18",
+  "model_type": "video",
+  "page_url": "https://fal.run/bytedance/seedance-2.6/flash/text-to-video",
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "endpoints": [
+    "video"
+  ],
+  "last_updated": "2026-12-22",
+  "_generated": {
+    "name": "2b088ec1",
+    "description": "8370e659",
+    "status": "379ac110",
+    "release_date": "e12fd0e5",
+    "model_type": "4d1b75ca",
+    "page_url": "d618cbaa",
+    "modalities": "135102b7",
+    "endpoints": "7a78c070"
+  }
+}

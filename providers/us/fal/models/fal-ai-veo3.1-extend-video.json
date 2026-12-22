@@ -1,6 +1,6 @@
 {
   "id": "fal-ai/veo3.1/extend-video",
-  "name": "Veo 3.1",
+  "name": "Veo 3.1 Extend Video",
   "created_by": "fal",
   "source": "official",
   "description": "Extend Veo-Created Videos up to 30 seconds",
@@ -11,7 +11,7 @@
   "tagline": "Extend Veo-Created Videos up to 30 seconds",
   "last_seen_at": "2026-04-28",
   "_generated": {
-    "name": "7db5be58",
+    "name": "dab38d53",
     "description": "859cda3d",
     "status": "379ac110",
     "release_date": "56423574",
@@ -20,5 +20,5 @@
     "tagline": "859cda3d",
     "last_seen_at": "52326430"
   },
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-22"
 }

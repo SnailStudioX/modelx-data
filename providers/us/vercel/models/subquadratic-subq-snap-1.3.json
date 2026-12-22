@@ -8,15 +8,15 @@
     "streaming": true,
     "vision": true
   },
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "_generated": {
     "name": "d319dbf1",
     "context_window": "aecdc740",
     "capabilities": "8a3b232e",
-    "pricing": "52a74acf"
+    "pricing": "8d85a56c"
   },
   "pricing": {
-    "input": 0.04,
+    "input": 0.02,
     "output": 0
   }
 }

@@ -3,7 +3,7 @@
   "name": "HappyWan Prime US Extend Video",
   "created_by": "alibaba",
   "source": "official",
-  "description": "HappyWan Prime US continues an existing video from a text prompt and optional image, video, and audio references.",
+  "description": "HappyWan Prime US continues an existing video from a text prompt and optional reference videos.",
   "status": "active",
   "release_date": "2026-12-08",
   "model_type": "other",
@@ -11,10 +11,10 @@
   "capabilities": {
     "vision": true
   },
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "_generated": {
     "name": "6f21f24d",
-    "description": "d04fee4c",
+    "description": "05ea41e2",
     "status": "379ac110",
     "release_date": "64a9cde2",
     "model_type": "ddb0b7bc",
