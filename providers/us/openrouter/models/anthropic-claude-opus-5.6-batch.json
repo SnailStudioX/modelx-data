@@ -1,0 +1,42 @@
+{
+  "id": "anthropic/claude-opus-5.6:batch",
+  "name": "Anthropic: Claude Opus 5.6 (batch)",
+  "created_by": "anthropic",
+  "source": "official",
+  "family": "claude-opus",
+  "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price.",
+  "release_date": "2026-12-21",
+  "context_window": 1000000,
+  "max_output_tokens": 128000,
+  "capabilities": {
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 10,
+    "cached_input": 0.1
+  },
+  "last_updated": "2026-12-23",
+  "_generated": {
+    "name": "a9942cfd",
+    "family": "4e4c4b18",
+    "description": "23bdfa35",
+    "release_date": "97d05589",
+    "context_window": "8155bc54",
+    "max_output_tokens": "34434798",
+    "capabilities": "f533f522",
+    "modalities": "6399757e",
+    "pricing": "6877e3a9"
+  }
+}

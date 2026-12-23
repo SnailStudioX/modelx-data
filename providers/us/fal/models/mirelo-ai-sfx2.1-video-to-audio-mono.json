@@ -1,0 +1,20 @@
+{
+  "id": "mirelo-ai/sfx2.1/video-to-audio/mono",
+  "name": "Mirelo SFX 2.1 (Video to Audio, Mono)",
+  "created_by": "mirelo-ai",
+  "source": "official",
+  "description": "Generates synchronized mono sound effects for a video as audio files, with speech preserved or separated.",
+  "status": "active",
+  "release_date": "2026-12-11",
+  "model_type": "other",
+  "page_url": "https://fal.run/mirelo-ai/sfx2.1/video-to-audio/mono",
+  "last_updated": "2026-12-23",
+  "_generated": {
+    "name": "b7f728c3",
+    "description": "ea74fcb3",
+    "status": "379ac110",
+    "release_date": "d0164be5",
+    "model_type": "ddb0b7bc",
+    "page_url": "3bee6df0"
+  }
+}

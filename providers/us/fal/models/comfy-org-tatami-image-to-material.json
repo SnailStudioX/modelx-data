@@ -1,0 +1,38 @@
+{
+  "id": "comfy-org/tatami/image-to-material",
+  "name": "Comfy Tatami Image-to-Material",
+  "created_by": "comfy-org",
+  "source": "official",
+  "description": "Predict PBR materials from images using Comfy's Tatami",
+  "status": "active",
+  "release_date": "2026-12-23",
+  "model_type": "image",
+  "page_url": "https://fal.run/comfy-org/tatami/image-to-material",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "endpoints": [
+    "images"
+  ],
+  "last_updated": "2026-12-23",
+  "_generated": {
+    "name": "15ac2659",
+    "description": "5de02769",
+    "status": "379ac110",
+    "release_date": "68a8fcf7",
+    "model_type": "db8857fe",
+    "page_url": "8b330cfa",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mirelo-ai/sfx2.1/text-to-audio/mono",
+  "name": "Mirelo SFX 2.1 (Text to Audio, Mono)",
+  "created_by": "mirelo-ai",
+  "source": "official",
+  "description": "Generates mono sound effects and ambience from a text description, up to 600 seconds long, with up to 4 variations per request.",
+  "status": "active",
+  "release_date": "2026-12-11",
+  "model_type": "other",
+  "page_url": "https://fal.run/mirelo-ai/sfx2.1/text-to-audio/mono",
+  "last_updated": "2026-12-23",
+  "_generated": {
+    "name": "c823158d",
+    "description": "8ade1b19",
+    "status": "379ac110",
+    "release_date": "d0164be5",
+    "model_type": "ddb0b7bc",
+    "page_url": "c3b46f21"
+  }
+}
