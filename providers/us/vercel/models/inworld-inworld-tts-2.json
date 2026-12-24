@@ -7,13 +7,13 @@
     "streaming": true
   },
   "pricing": {
-    "input": 25,
+    "input": 20,
     "output": 0
   },
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "_generated": {
     "name": "56f53040",
     "capabilities": "0fa77dc6",
-    "pricing": "60b9c1ae"
+    "pricing": "fca5cb8c"
   }
 }

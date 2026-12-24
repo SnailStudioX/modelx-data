@@ -4,7 +4,7 @@
   "created_by": "deepseek-v3-360gpt-pro",
   "source": "official",
   "family": "deepseek",
-  "context_window": 32192,
+  "context_window": 1000000,
   "model_type": "chat",
   "capabilities": {
     "streaming": true,
@@ -23,11 +23,11 @@
     "input": 2,
     "output": 5
   },
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "_generated": {
     "name": "25bf8b7a",
     "family": "4b81b92d",
-    "context_window": "07294807",
+    "context_window": "8155bc54",
     "model_type": "d669f408",
     "capabilities": "1d6c1abb",
     "modalities": "68e53d93",

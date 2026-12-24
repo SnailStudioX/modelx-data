@@ -17,10 +17,10 @@
     ]
   },
   "pricing": {
-    "input": 3.2,
-    "output": 17.6
+    "input": 4,
+    "output": 22
   },
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "_generated": {
     "name": "4a3ba9cf",
     "description": "ffdcb1af",
@@ -28,6 +28,6 @@
     "context_window": "10e4d788",
     "max_output_tokens": "cc83ee3e",
     "modalities": "6399757e",
-    "pricing": "f45a70be"
+    "pricing": "bab7e13a"
   }
 }

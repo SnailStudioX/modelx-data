@@ -8,15 +8,11 @@
   "parameters": 120,
   "page_url": "https://ollama.com/library/nemotron-3.5-super",
   "capabilities": {
-    "streaming": true,
-    "vision": true,
-    "tool_call": true,
-    "reasoning": true
+    "streaming": true
   },
   "modalities": {
     "input": [
-      "text",
-      "image"
+      "text"
     ],
     "output": [
       "text"
@@ -24,16 +20,20 @@
   },
   "reasoning_tokens": true,
   "open_weight": true,
-  "last_updated": "2026-10-19",
+  "last_updated": "2026-12-24",
   "_generated": {
     "name": "d8bcf7d2",
     "description": "85631df2",
     "license": "6327aaea",
     "parameters": "da4fb5c6",
     "page_url": "84744f47",
-    "capabilities": "a19166f1",
-    "modalities": "6399757e",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
     "reasoning_tokens": "b326b506",
-    "open_weight": "b326b506"
-  }
+    "open_weight": "b326b506",
+    "release_date": "97d05589",
+    "context_window": "4a1d32eb"
+  },
+  "release_date": "2026-12-21",
+  "context_window": 262144
 }

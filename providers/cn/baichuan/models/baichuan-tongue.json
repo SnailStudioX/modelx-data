@@ -1,0 +1,34 @@
+{
+  "id": "baichuan-tongue",
+  "name": "baichuan-tongue",
+  "created_by": "baichuan",
+  "source": "official",
+  "family": "baichuan",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 6,
+    "output": 17
+  },
+  "last_updated": "2026-12-24",
+  "_generated": {
+    "name": "00125333",
+    "family": "3cbc9929",
+    "model_type": "d669f408",
+    "capabilities": "1d6c1abb",
+    "modalities": "68e53d93",
+    "pricing": "e94c35ae"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "gptkua",
+  "name": "gptkua",
+  "created_by": "openai",
+  "source": "official",
+  "capabilities": {
+    "streaming": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "open_weight": true,
+  "last_updated": "2026-12-24",
+  "_generated": {
+    "name": "5b0ef9ad",
+    "capabilities": "0fa77dc6",
+    "modalities": "68e53d93",
+    "open_weight": "b326b506"
+  }
+}
