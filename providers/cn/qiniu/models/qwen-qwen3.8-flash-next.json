@@ -23,9 +23,9 @@
     ]
   },
   "pricing": {
-    "output": 3
+    "output": 2.7
   },
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "_generated": {
     "name": "6bc18700",
     "family": "a3af76f3",
@@ -33,6 +33,6 @@
     "model_type": "d669f408",
     "capabilities": "0946b777",
     "modalities": "3ad4060a",
-    "pricing": "b0f16cb8"
+    "pricing": "9e66ad68"
   }
 }
