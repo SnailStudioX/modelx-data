@@ -7,7 +7,7 @@
   "description": "This model always redirects to the latest model in the DeepSeek Flash family.",
   "release_date": "2026-09-14",
   "context_window": 1048576,
-  "max_output_tokens": 393216,
+  "max_output_tokens": 65536,
   "capabilities": {
     "tool_call": true,
     "structured_output": true,
@@ -23,20 +23,20 @@
     ]
   },
   "pricing": {
-    "input": 0.2,
-    "output": 1.05,
+    "input": 0.21,
+    "output": 1.1,
     "cached_input": 0.002
   },
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "_generated": {
     "name": "225c3d9b",
     "family": "4b81b92d",
     "description": "395186cf",
     "release_date": "d5789345",
     "context_window": "7d28a051",
-    "max_output_tokens": "628f482c",
+    "max_output_tokens": "297ce0b3",
     "capabilities": "f533f522",
     "modalities": "6399757e",
-    "pricing": "e4ab11fd"
+    "pricing": "4b69a5fd"
   }
 }
