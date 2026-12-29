@@ -1,0 +1,35 @@
+{
+  "id": "kimi-k3.2-flash",
+  "name": "kimi-k3.2-flash",
+  "created_by": "tencent",
+  "source": "official",
+  "family": "kimi-k3.2",
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "input": 2,
+    "output": 8,
+    "cached_input": 0.04
+  },
+  "last_updated": "2026-12-29",
+  "_generated": {
+    "name": "627a54e1",
+    "family": "4ec9c6f3",
+    "model_type": "d669f408",
+    "capabilities": "1d6c1abb",
+    "modalities": "68e53d93",
+    "pricing": "da6d480b"
+  }
+}

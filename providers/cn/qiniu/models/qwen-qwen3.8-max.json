@@ -7,7 +7,10 @@
   "context_window": 1000000,
   "model_type": "chat",
   "capabilities": {
-    "streaming": true
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
   },
   "modalities": {
     "input": [
@@ -22,13 +25,13 @@
   "pricing": {
     "output": 36
   },
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "_generated": {
     "name": "69e946cb",
     "family": "a3af76f3",
     "context_window": "8155bc54",
     "model_type": "d669f408",
-    "capabilities": "0fa77dc6",
+    "capabilities": "0946b777",
     "modalities": "3ad4060a",
     "pricing": "4c90a664"
   }

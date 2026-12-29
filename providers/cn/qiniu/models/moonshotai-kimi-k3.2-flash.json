@@ -1,0 +1,38 @@
+{
+  "id": "moonshotai-kimi-k3.2-flash",
+  "name": "Kimi-K3.2-Flash",
+  "created_by": "moonshot-kimi",
+  "source": "official",
+  "family": "moonshot",
+  "context_window": 1048576,
+  "model_type": "chat",
+  "capabilities": {
+    "streaming": true,
+    "tool_call": true,
+    "structured_output": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "pricing": {
+    "output": 8
+  },
+  "last_updated": "2026-12-29",
+  "_generated": {
+    "name": "584a98b4",
+    "family": "9126e350",
+    "context_window": "7d28a051",
+    "model_type": "d669f408",
+    "capabilities": "0946b777",
+    "modalities": "3ad4060a",
+    "pricing": "dde55a13"
+  }
+}

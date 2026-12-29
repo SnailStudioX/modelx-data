@@ -15,7 +15,7 @@
   "modalities": {
     "input": [
       "text",
-      "audio",
+      "image",
       "video"
     ],
     "output": [
@@ -25,14 +25,14 @@
   "pricing": {
     "output": 8
   },
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "_generated": {
     "name": "4c08fc8e",
     "family": "a3af76f3",
     "context_window": "8155bc54",
     "model_type": "d669f408",
     "capabilities": "0946b777",
-    "modalities": "41a2aadf",
+    "modalities": "3ad4060a",
     "pricing": "dde55a13"
   }
 }

@@ -3,7 +3,7 @@
   "name": "Perplexity: Sonar Deep Research",
   "created_by": "perplexity",
   "source": "official",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "description": "Sonar Deep Research is a research-focused model designed for multi-step retrieval, synthesis, and reasoning across complex topics.",
   "context_window": 128000,
   "modalities": {
@@ -15,6 +15,7 @@
     ]
   },
   "capabilities": {
+    "structured_output": true,
     "reasoning": true
   },
   "pricing": {
@@ -26,7 +27,7 @@
     "description": "34e72e31",
     "context_window": "34434798",
     "modalities": "68e53d93",
-    "capabilities": "7107421f",
+    "capabilities": "ee598c3a",
     "pricing": "9d7f5a51",
     "family": "8b8f2acb",
     "model_type": "d669f408",
