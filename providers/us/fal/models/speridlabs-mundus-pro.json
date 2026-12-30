@@ -1,0 +1,24 @@
+{
+  "id": "speridlabs/mundus-pro",
+  "name": "Mundus Pro",
+  "created_by": "speridlabs",
+  "source": "official",
+  "description": "Turn text, up to ten photos, or both into a 3D world.",
+  "status": "active",
+  "release_date": "2026-12-29",
+  "model_type": "other",
+  "page_url": "https://fal.run/speridlabs/mundus-pro",
+  "capabilities": {
+    "vision": true
+  },
+  "last_updated": "2026-12-30",
+  "_generated": {
+    "name": "ed207cdf",
+    "description": "11ee17b2",
+    "status": "379ac110",
+    "release_date": "5c031f45",
+    "model_type": "ddb0b7bc",
+    "page_url": "3fdf330e",
+    "capabilities": "d3117eb0"
+  }
+}
