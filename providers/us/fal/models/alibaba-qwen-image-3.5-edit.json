@@ -1,0 +1,40 @@
+{
+  "id": "alibaba/qwen-image-3.5/edit",
+  "name": "Qwen Image 3.5 Edit",
+  "created_by": "alibaba",
+  "source": "official",
+  "family": "qwen",
+  "description": "Qwen Image 3.5 Edit edits images from text instructions and one to ten reference images at resolutions up to 4.2 megapixels.",
+  "status": "active",
+  "release_date": "2026-12-23",
+  "model_type": "image",
+  "page_url": "https://fal.run/alibaba/qwen-image-3.5/edit",
+  "capabilities": {
+    "vision": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "endpoints": [
+    "images"
+  ],
+  "last_updated": "2026-12-31",
+  "_generated": {
+    "name": "f9533bd4",
+    "family": "a3af76f3",
+    "description": "cfcf91b5",
+    "status": "379ac110",
+    "release_date": "68a8fcf7",
+    "model_type": "db8857fe",
+    "page_url": "149f6092",
+    "capabilities": "d3117eb0",
+    "modalities": "bbf9b8bb",
+    "endpoints": "9a7c17cc"
+  }
+}

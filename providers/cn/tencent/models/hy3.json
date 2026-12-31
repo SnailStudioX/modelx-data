@@ -19,17 +19,17 @@
     ]
   },
   "pricing": {
-    "input": 1,
-    "output": 4,
-    "cached_input": 0.25
+    "input": 0.5,
+    "output": 2,
+    "cached_input": 0.125
   },
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "_generated": {
     "name": "ab8385f7",
     "family": "39786cc8",
     "model_type": "d669f408",
     "capabilities": "1d6c1abb",
     "modalities": "68e53d93",
-    "pricing": "4290251f"
+    "pricing": "f934da26"
   }
 }

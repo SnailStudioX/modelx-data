@@ -9,11 +9,16 @@
     "streaming": true,
     "tool_call": true
   },
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "_generated": {
     "name": "2c4dfdeb",
     "context_window": "8155bc54",
     "model_type": "d669f408",
-    "capabilities": "48995a4e"
+    "capabilities": "48995a4e",
+    "pricing": "edbb3c0f"
+  },
+  "pricing": {
+    "input": 0.05,
+    "output": 0
   }
 }

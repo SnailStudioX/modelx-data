@@ -12,15 +12,15 @@
     "reasoning": true
   },
   "pricing": {
-    "input": 0.42,
-    "output": 1.25
+    "input": 0.83,
+    "output": 2.5
   },
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "_generated": {
     "name": "d7fff7ed",
     "context_window": "8155bc54",
     "model_type": "d669f408",
     "capabilities": "a19166f1",
-    "pricing": "9ec0935d"
+    "pricing": "c729793e"
   }
 }

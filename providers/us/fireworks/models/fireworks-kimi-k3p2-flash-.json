@@ -1,0 +1,22 @@
+{
+  "id": "fireworks/kimi-k3p2-flash/",
+  "name": "",
+  "created_by": "moonshot",
+  "source": "official",
+  "page_url": "https://fireworks.ai/models/fireworks/kimi-k3p2-flash/",
+  "capabilities": {
+    "streaming": true
+  },
+  "pricing": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+  },
+  "last_updated": "2026-12-31",
+  "_generated": {
+    "name": "9d4568c0",
+    "page_url": "951c8815",
+    "capabilities": "0fa77dc6",
+    "pricing": "a9b69dbc"
+  }
+}
