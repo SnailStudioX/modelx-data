@@ -1,0 +1,41 @@
+{
+  "id": "kimi-k3.2-flash",
+  "name": "kimi-k3.2-flash",
+  "created_by": "moonshot",
+  "source": "official",
+  "family": "kimi-k3.2",
+  "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+  "release_date": "2026-12-22",
+  "license": "open-weight",
+  "page_url": "https://ollama.com/library/kimi-k3.2-flash",
+  "capabilities": {
+    "streaming": true,
+    "vision": true,
+    "tool_call": true,
+    "reasoning": true
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning_tokens": true,
+  "open_weight": true,
+  "last_updated": "2027-01-01",
+  "_generated": {
+    "name": "627a54e1",
+    "family": "4ec9c6f3",
+    "description": "3f8a4e51",
+    "release_date": "dbb4a24b",
+    "license": "6327aaea",
+    "page_url": "27f86b2f",
+    "capabilities": "a19166f1",
+    "modalities": "6399757e",
+    "reasoning_tokens": "b326b506",
+    "open_weight": "b326b506"
+  }
+}
