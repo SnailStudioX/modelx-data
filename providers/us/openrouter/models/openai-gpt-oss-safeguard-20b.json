@@ -3,11 +3,11 @@
   "name": "OpenAI: gpt-oss-safeguard-20b",
   "created_by": "openai",
   "source": "official",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "family": "gpt-oss",
   "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b.",
   "context_window": 131072,
-  "max_output_tokens": 65536,
+  "max_output_tokens": 117964,
   "modalities": {
     "input": [
       "text"
@@ -22,19 +22,18 @@
     "reasoning": true
   },
   "pricing": {
-    "input": 0.17,
-    "output": 0.36,
-    "cached_input": 0.09
+    "input": 0.07,
+    "output": 0.2
   },
   "_generated": {
     "name": "3d9028b9",
     "family": "82d0cb0b",
     "description": "8a099f2d",
     "context_window": "f7de594e",
-    "max_output_tokens": "297ce0b3",
+    "max_output_tokens": "242f56a4",
     "modalities": "68e53d93",
     "capabilities": "f533f522",
-    "pricing": "ac553e15",
+    "pricing": "0c606fe4",
     "model_type": "1e7a7b87",
     "parameters": "98f13708",
     "release_date": "ea42b142",

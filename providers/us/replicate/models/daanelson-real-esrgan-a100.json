@@ -1,0 +1,16 @@
+{
+  "id": "daanelson/real-esrgan-a100",
+  "name": "Real Esrgan A100",
+  "created_by": "daanelson",
+  "source": "official",
+  "status": "active",
+  "model_type": "other",
+  "page_url": "https://replicate.com/daanelson/real-esrgan-a100",
+  "last_updated": "2027-01-02",
+  "_generated": {
+    "name": "5970837b",
+    "status": "379ac110",
+    "model_type": "ddb0b7bc",
+    "page_url": "7e10bddc"
+  }
+}

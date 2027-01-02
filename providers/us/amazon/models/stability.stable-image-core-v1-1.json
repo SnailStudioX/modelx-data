@@ -3,7 +3,7 @@
   "name": "Stable Image Core 1.0",
   "created_by": "stability",
   "source": "official",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "model_type": "image",
   "modalities": {
     "input": [

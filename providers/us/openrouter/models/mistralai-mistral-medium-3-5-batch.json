@@ -24,9 +24,10 @@
   },
   "pricing": {
     "input": 0.75,
-    "output": 3.75
+    "output": 3.75,
+    "cached_input": 0.075
   },
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "_generated": {
     "name": "3e241c7b",
     "family": "a57f1b52",
@@ -36,7 +37,7 @@
     "max_output_tokens": "fbae4e32",
     "capabilities": "f533f522",
     "modalities": "6399757e",
-    "pricing": "a9310148",
+    "pricing": "ba418c83",
     "status": "2e2f74dc",
     "deprecation_date": "3d0c3f66"
   },
